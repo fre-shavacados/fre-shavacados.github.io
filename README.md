@@ -1,3 +1,5 @@
-# fre-shavacados.github.io
-*test*
-----------------
+This site can’t be reached
+Check if there is a typo in plleenasd.com.
+
+If spelling is correct, try running Windows Network Diagnostics.
+DNS_PROBE_FINISHED_NXDOMAIN
